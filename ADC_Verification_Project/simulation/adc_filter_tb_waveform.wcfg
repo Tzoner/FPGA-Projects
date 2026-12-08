@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="adc_filter_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="adc_filter_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="600.001 ns"></ZoomEndTime>
+      <Cursor1Time time="600.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="238"></NameColumnWidth>
+      <ValueColumnWidth column_width="119"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="11" />
+   <wvobject fp_name="/adc_filter_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/adc_data" type="array">
+      <obj_property name="ElementShortName">adc_data[11:0]</obj_property>
+      <obj_property name="ObjectShortName">adc_data[11:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/sample_valid" type="logic">
+      <obj_property name="ElementShortName">sample_valid</obj_property>
+      <obj_property name="ObjectShortName">sample_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/threshold" type="array">
+      <obj_property name="ElementShortName">threshold[11:0]</obj_property>
+      <obj_property name="ObjectShortName">threshold[11:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/filtered_value" type="array">
+      <obj_property name="ElementShortName">filtered_value[11:0]</obj_property>
+      <obj_property name="ObjectShortName">filtered_value[11:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/filtered_valid" type="logic">
+      <obj_property name="ElementShortName">filtered_valid</obj_property>
+      <obj_property name="ObjectShortName">filtered_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/threshold_exceeded" type="logic">
+      <obj_property name="ElementShortName">threshold_exceeded</obj_property>
+      <obj_property name="ObjectShortName">threshold_exceeded</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/ADC_WIDTH" type="other">
+      <obj_property name="ElementShortName">ADC_WIDTH</obj_property>
+      <obj_property name="ObjectShortName">ADC_WIDTH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/adc_filter_tb/WINDOW_SIZE" type="other">
+      <obj_property name="ElementShortName">WINDOW_SIZE</obj_property>
+      <obj_property name="ObjectShortName">WINDOW_SIZE</obj_property>
+   </wvobject>
+</wave_config>
